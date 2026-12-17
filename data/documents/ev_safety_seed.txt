@@ -1,0 +1,1 @@
+Illustrative demonstration note, not a safety standard: Lithium-ion battery thermal runaway can involve heat generation, gas release and fire propagation. Risk assessment should distinguish observed test evidence, model assumptions and uncertain scenarios. Consequential engineering decisions require qualified human review.
