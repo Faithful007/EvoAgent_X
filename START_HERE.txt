@@ -1,0 +1,10 @@
+EvoAgent-X implementation package
+
+1. Read README.md.
+2. Read latex/EvoAgentX_Implementation_Guide.tex.
+3. Install Python 3.11+ and Ollama; see README.
+4. Install requirements and run: uvicorn app.main:app --reload
+5. Open http://127.0.0.1:8000/docs
+
+Compile from the latex directory so ../app and ../tests listings resolve:
+  latexmk -pdf EvoAgentX_Implementation_Guide.tex
